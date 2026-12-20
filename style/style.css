@@ -6,7 +6,7 @@
     font-family: ComforterBrush;
     src: url(comforter-brush/ComforterBrush-Regular.ttf);
 }
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -18,7 +18,7 @@ body {
     line-height: 1.5;
     overflow-x: hidden;
 }
-a{
+a {
     text-decoration: none;
     color: inherit;
     transition: 0.3s;
@@ -262,7 +262,7 @@ a{
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 14px;
-    font-family:Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 .btn-cart {
     background-color: #0f3124;
@@ -544,4 +544,526 @@ footer {
     text-align: center;
     font-size: 14px;
     color: #a5b8af;
+}
+/* Ноутбук*/
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 15px;
+    }
+    .logo-icon img {
+        width: 55px;
+        height: 55px;
+    }
+    .nav-pills {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .nav-pill {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+    .nav-pills img {
+        width: 28px;
+        height: 28px;
+    }
+    .hero-content{
+        margin-left: 140px;
+
+    }
+    .hero {
+        height: auto;
+        min-height: 520px;
+        padding: 60px 0 100px;
+    }
+    .hero-title,
+    .hero-title1 {
+        font-size: 42px;
+    }
+    .hero-text {
+        font-size: 18px;
+    }
+    .btn {
+        font-size: 16px;
+        padding: 12px 22px;
+    }
+    .section {
+        padding: 55px 0;
+    }
+    .section-title {
+        font-size: 32px;
+    }
+    .all-gifts-link {
+        position: static;
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 13px;
+    }
+    .filter-tab {
+        font-size: 16px;
+        padding: 8px 24px;
+    }
+    .slider-arrow {
+        display: none;
+    }
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    .product-title {
+        font-size: 20px;
+    }
+    .product-cat {
+        font-size: 14px;
+    }
+    .stars {
+        font-size: 18px;
+    }
+    .product-price {
+        font-size: 20px;
+    }
+    .btn-cart {
+        font-size: 14px;
+    }
+    .promo-content {
+        max-width: 460px;
+    }
+    .promo-title {
+        font-size: 36px;
+    }
+    .promo-text {
+        font-size: 16px;
+    }
+    .feature-item {
+        padding: 10px 15px;
+    }
+    .feature-title {
+        font-size: 17px;
+    }
+    .feature-text {
+        font-size: 14px;
+    }
+    .newsletter-title {
+        font-size: 38px;
+    }
+    .services-grid {
+        gap: 20px;
+    }
+    .service-card {
+        height: 230px;
+    }
+    .service-title {
+        font-size: 32px;
+    }
+    .service-subtitle {
+        font-size: 14px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+    .footer-logo-icon img {
+        width: 70px;
+        height: 70px;
+    }
+    .social-icon {
+        width: 44px;
+        height: 44px;
+    }
+    .social-icon img {
+        width: 24px;
+        height: 24px;
+    }
+}
+/* Планшет*/
+@media (max-width: 768px) {
+    .header-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .logo-icon img {
+        width: 50px;
+        height: 50px;
+    }
+    .nav-pills {
+        gap: 8px;
+        justify-content: center;
+    }
+    .nav-pill {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+    .nav-pills img {
+        width: 24px;
+        height: 24px;
+    }
+    .hero {
+        height: auto;
+        min-height: 440px;
+        padding: 30px 0 60px;
+        background-position: center;
+    }
+    .hero-content {
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .hero-title,
+    .hero-title1 {
+        font-size: 32px;
+    }
+    .hero-text {
+        margin: 0 auto 25px;
+    }
+    .btn {
+        font-size: 13px;
+        padding: 11px 18px;
+    }
+    .section {
+        padding: 45px 0;
+    }
+    .section-supertitle {
+        font-size: 12px;
+    }
+    .section-title {
+        font-size: 26px;
+    }
+    .bow-divider::before,
+    .bow-divider::after {
+        width: 40px;
+    }
+    .filter-tabs {
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+    .filter-tab {
+        padding: 7px 18px;
+        font-size: 13px;
+    }
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    .promo-banner {
+        padding: 50px 0;
+    }
+    .promo-content {
+        margin-left: 0;
+        max-width: 100%;
+        text-align: center;
+    }
+    .promo-supertitle {
+        font-size: 12px;
+    }
+    .promo-title {
+        font-size: 28px;
+    }
+    .promo-text {
+        font-size: 14px;
+    }
+    .features {
+        padding: 40px 0;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .feature-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(122, 28, 28, 0.2);
+        padding: 0 0 20px;
+    }
+    .feature-item:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+    .feature-title {
+        font-size: 16px;
+    }
+    .feature-text {
+        font-size: 13px;
+    }
+    .newsletter {
+        padding: 50px 0;
+    }
+    .newsletter-supertitle {
+        font-size: 12px;
+    }
+    .newsletter-title {
+        font-size: 28px;
+    }
+    .newsletter-text {
+        font-size: 14px;
+    }
+    .newsletter-form {
+        flex-direction: column;
+        gap: 10px;
+        max-width: 400px;
+    }
+    .newsletter-input,
+    .newsletter-btn {
+        border-radius: 30px;
+        width: 100%;
+        text-align: center;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+    .service-card {
+        height: 200px;
+    }
+    .service-title {
+        font-size: 28px;
+    }
+    .service-subtitle {
+        font-size: 13px;
+    }
+    footer {
+        padding: 45px 0 25px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+        margin-bottom: 25px;
+    }
+    .footer-brand {
+        max-width: 100%;
+    }
+    .footer-col-title {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    .footer-col a {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+    .footer-bottom {
+        font-size: 12px;
+        padding-top: 18px;
+    }
+}
+/* Телефон*/
+@media (max-width: 480px) {
+    .container {
+        padding: 0 10px;
+    }
+    .logo-icon img {
+        width: 42px;
+        height: 42px;
+    }
+    .nav-pills {
+        gap: 5px;
+    }
+    .nav-pill {
+        font-size: 8px;
+        padding: 4px 8px;
+        border-radius: 20px;
+    }
+    .nav-pills img {
+        width: 20px;
+        height: 20px;
+    }
+    .hero {
+        min-height: auto;
+        padding: 20px 0 40px;
+    }
+    .hero-subtitle {
+        font-size: 12px;
+    }
+    .hero-content {
+        max-width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+    .hero-title,
+    .hero-title1 {
+        font-size: 17px;
+    }
+    .hero-text {
+        font-size: 12px;
+        margin: 0 auto 15px;
+    }
+    .btn {
+        font-size: 10px;
+        padding: 9px 12px;
+        letter-spacing: 0.4px;
+        text-align: center;
+        white-space: normal;
+    }
+    .section {
+        padding: 25px 0;
+    }
+    .section-header {
+        margin-bottom: 20px;
+    }
+    .section-supertitle {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+    .section-title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    .bow-divider::before,
+    .bow-divider::after {
+        width: 22px;
+    }
+    .bow-divider img {
+        max-width: 26px;
+    }
+    .all-gifts-link {
+        font-size: 10px;
+        margin-top: 6px;
+    }
+    .filter-tabs {
+        gap: 5px;
+        margin-bottom: 16px;
+    }
+    .filter-tab {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+    .product-card {
+        padding: 10px;
+    }
+    .product-img {
+        height: 170px;
+        margin-bottom: 10px;
+    }
+    .product-title {
+        font-size: 16px;
+    }
+    .product-cat {
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+    .stars {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+    .product-price {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+    .btn-cart {
+        font-size: 11px;
+        padding: 8px 10px;
+        gap: 5px;
+    }
+    .btn-cart img {
+        max-width: 14px;
+    }
+    .promo-banner {
+        padding: 30px 0;
+        margin: 15px 0;
+    }
+    .promo-supertitle {
+        font-size: 9px;
+    }
+    .promo-title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    .promo-text {
+        font-size: 11px;
+        margin-bottom: 15px;
+    }
+    .features {
+        padding: 25px 0;
+    }
+    .features-grid {
+        gap: 15px;
+    }
+    .feature-item {
+        padding-bottom: 15px;
+    }
+    .feature-icon img {
+        max-width: 34px;
+        margin-bottom: 8px;
+    }
+    .feature-title {
+        font-size: 13px;
+    }
+    .feature-text {
+        font-size: 11px;
+    }
+    .newsletter {
+        padding: 30px 0;
+    }
+    .newsletter-supertitle {
+        font-size: 9px;
+        margin-bottom: 6px;
+    }
+    .newsletter-title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+    .newsletter-title br {
+        display: none;
+    }
+    .newsletter-text {
+        font-size: 11px;
+        margin-bottom: 15px;
+    }
+    .newsletter-input,
+    .newsletter-btn {
+        padding: 10px 14px;
+        font-size: 10px;
+    }
+    .service-card {
+        height: 150px;
+        padding: 10px;
+        border-width: 5px;
+    }
+    .service-title {
+        font-size: 20px;
+    }
+    .service-subtitle {
+        font-size: 10px;
+    }
+    footer {
+        padding: 30px 0 18px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .footer-logo {
+        margin: 0 auto 10px;
+    }
+    .footer-logo-icon img {
+        width: 55px;
+        height: 55px;
+    }
+    .footer-desc {
+        font-size: 11px;
+        margin-bottom: 14px;
+    }
+    .social-icons {
+        justify-content: center;
+        gap: 10px;
+    }
+    .social-icon {
+        width: 34px;
+        height: 34px;
+    }
+    .social-icon img {
+        width: 18px;
+        height: 18px;
+    }
+    .footer-col-title {
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    .footer-col a {
+        font-size: 11px;
+        margin-bottom: 6px;
+    }
+    .footer-bottom {
+        font-size: 10px;
+        padding-top: 14px;
+    }
 }
