@@ -1,0 +1,1 @@
+Copyright 2015 The Comforter Brush Project Authors (https://github.com/googlefonts/comforter-brush)
