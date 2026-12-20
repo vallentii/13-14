@@ -1,0 +1,134 @@
+@font-face {
+    font-family: BonaNova;
+    src: url(bona-nova/BonaNova-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: BonaNova;
+}
+body {
+    background-color: #e6d2b4;
+    color: #1a1a1a;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+    transition: 0.3s;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #7a1c1c;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 20px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+.btn:hover {
+    background-color: #5e1414;
+}
+/*ШАПКА*/
+.header {
+    background:
+        url(../img/img1.png) center/cover no-repeat;
+    padding: 12px 0;
+    position: relative;
+    z-index: 10;
+}
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.logo-small {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+.nav-pills {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    flex: 1;
+}
+.nav-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 16px;
+    padding: 8px 18px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    background: rgba(74, 21, 21, 0.35);
+    white-space: nowrap;
+    line-height: 1;
+}
+.nav-pill:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+.login-link {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 500;
+}
+/*ГЛАВНЫЙ БАННЕР*/
+.hero {
+    position: relative;
+    background: url('../img/ban1.png') center/cover no-repeat;
+    color: #ffffff;
+    height: 660px;
+    padding: 90px 0 150px;
+}
+.hero-content {
+    max-width: 600px;
+}
+.hero-subtitle {
+    font-size: 20px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #d3c5b0;
+    margin-bottom: 12px;
+}
+.hero-title1 {
+    font-size: 54px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    font-weight: 400;
+    color: #d3c5b0;
+}
+.hero-title {
+    font-size: 54px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+.hero-text {
+    font-size: 22px;
+    color: #d8d8d8;
+    margin-bottom: 35px;
+    max-width: 800px;
+    line-height: 1.6;
+}
